@@ -519,6 +519,17 @@ blockquote {
     margin-right: -15px;
 }
 
+.map-pin-2 {
+    background-image: url(https://i.imgur.com/QWfXvXl.png);
+    background-size: contain;
+    width: 160px;
+    height: 100px;
+    background-repeat: no-repeat;
+    display: inline-block;
+    margin: -5px;
+    margin-right: -15px;
+}
+
 /* ------------------------------------------------------ */
 /* https://archiveofourown.org/works/6434845/chapters/14729722 */
 
